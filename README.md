@@ -185,3 +185,5 @@ Spark reads from Kafka, processes the streams, and saves Parquet files to `outpu
 ---
 
 > *This project simulates an enterprise-level smart city data platform and reflects real-world data engineering architectures used in large-scale systems.*
+
+<!-- Profile repository ordering refresh: position 6 of 14 -->
