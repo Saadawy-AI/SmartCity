@@ -13,7 +13,7 @@
 
 Smart City is an end-to-end **real-time data engineering platform** that simulates and processes smart city IoT data — including vehicle movement, GPS tracking, traffic cameras, weather sensors, and emergency events.
 
-The project demonstrates how modern cities can collect massive streaming data, process it in real time using distributed computing, and store it in a structured format ready for analytics and AI applications.
+The project demonstrates a local, Docker-based streaming workflow: simulated events are published to Kafka, processed by Spark Structured Streaming, and written as checkpointed Parquet files to local storage. Cloud storage and dashboards are future extensions, not part of the current data path.
 
 ---
 
@@ -179,8 +179,8 @@ Spark reads from Kafka, processes the streams, and saves Parquet files to `outpu
 
 ## 👤 Author
 
-**Mohamed Saadawy**
-📎 [GitHub](https://github.com/Saadawy-AI) · [LinkedIn](https://linkedin.com/in/muhammad-saadawy) · [Portfolio](https://saadawy-ai.github.io/My-Portfolio/)
+**Muhammad Mostafa Saadawy**
+📎 [GitHub](https://github.com/Saadawy-AI) · [LinkedIn](https://www.linkedin.com/in/muhammad-saadawy/) · [Portfolio](https://saadawy-portfolio.vercel.app/)
 
 ---
 
